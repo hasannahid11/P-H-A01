@@ -131,3 +131,25 @@
     height: 80px;
     object-fit: contain;
 }
+footer{
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    height: 80px;
+}
+.footer-end {
+    width: 100%;
+    text-align: center;
+}
+.footer-icons{
+    font-size: x-large;
+    padding-right: 100px;
+    color: white;
+    cursor: pointer;
+}
+.footer-icons i:hover{
+    color: #342dff;
+}
